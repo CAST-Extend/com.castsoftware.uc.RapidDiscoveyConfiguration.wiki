@@ -7,7 +7,7 @@ The extension is published under GNU LGPL v3 open source license
 - [Introduction](#introduction)
 - [In what situation should you install this extension?](#situation)
 - [Use cases](#cases)
-- [CAST AIP versions compatibility](#AIPcompatibility)
+- [CAST AIP Console compatibility](#AIPcompatibility)
 - [Supported DBMS servers](#SupportedDBMS)
 - [Configuration instructions](#Configuration)
 - [Operation instructions](#Operation)  
@@ -32,8 +32,7 @@ This extension provides a consolidated app discovery report. It manages the foll
 * List of System End Points
 * List of Custom End points
        → Above details are obtained based on analysis results and data present in knowledge base
-* TCC configuration file to be used for configuring transactions 
-     → Above file is generated based on system/custom entry/end points identified in above set
+
 
 
 <a name="situation"></a>
@@ -50,9 +49,9 @@ This extension provides the following support:
 * **Quality analysis:** this extension should not be used when the scope of analysis.
 
 <a name="AIPcompatibility"></a>
-## CAST AIP compatibility
+## AIP Console compatibility
 
-This extension is tested on 8.3.5
+This extension is tested in AIP Console 1.14.x on AIP Core 8.3.x
 
 <a name="SupportedDBMS"></a>
 ## Supported DBMS servers
@@ -79,7 +78,7 @@ The extension will work after snapshot level (after all analyzers)
 
 <a name="Checks"></a>
 ###  Checks to be performed upon analysis
-The output will be shown in "Execute" tab of CMS in "Reports and Logs" section with  a link to open the report directly along with the path information.
+The output will be shown in Details Section of AIP Console and "Execute" tab of CMS in "Reports and Logs" section with a link to open the report directly along with the path information.
 
 <a name="expect"></a>
 ## What results can you expect?
@@ -93,9 +92,7 @@ Two files will be generated :
     * List of System End Points    → Identified by product out-of-the-box using standard configuration kit
     * List of Custom End points    → Identified by extension using pre-defined logics as part of extension
 
-  → This document can be used by AIA while discussing architecture details with app team / consultant
-2. TCC configuration file to be used for configuring transactions  
- → Above file should be imported by AIA into TCC and then FP should be computed.
+
 
 <a name="Bat"></a>
 ## How to use Bat File
@@ -114,12 +111,15 @@ Points to check before using bat tool.
 ## Limitations and potential enhancements
 add any if known enhancement
 
+<a name="RN"></a>
+##  Release Notes
+
 <a name="VR"></a>
 ## Versions
 Version 1.0.0 
+Version 1.0.1
+- Fixed the formatting and details reports issue.
 
-<a name="RN"></a>
-##  Release Notes
 
  
 
