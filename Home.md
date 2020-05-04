@@ -28,11 +28,10 @@ This extension provides a consolidated app discovery report. It manages the foll
    → Above details are obtained from DMT reports
 * DB Artifacts and their count
 * List of System Entry Points
-* List of Custom Entry points
+* List of Custom Entry Points
 * List of System End Points
-* List of Custom End points
-       → Above details are obtained based on analysis results and data present in knowledge base
-
+* List of Custom End Points
+       → Above details are obtained based on analysis results and data present in the knowledge base
 
 
 <a name="situation"></a>
@@ -44,7 +43,7 @@ This extension provides a consolidated app discovery report. It manages the foll
 <a name="cases"></a>
 ## Use cases
 This extension provides the following support:
-* **Agile Onboarding** : this extension can be used in accounts with Agile Onboarding use case which needs quick TAT to app team.
+* **Agile Onboarding**: this extension can be used in accounts with Agile Onboarding use case which needs quick TAT to app team.
 * **Standard Onboarding (transactions):** this extension can be used in account with Standard Onboarding use case with transaction configuration in scope.
 * **Quality analysis:** this extension should not be used when the scope of analysis.
 
@@ -78,29 +77,29 @@ The extension will work after snapshot level (after all analyzers)
 
 <a name="Checks"></a>
 ###  Checks to be performed upon analysis
-The output will be shown in Details Section of AIP Console and "Execute" tab of CMS in "Reports and Logs" section with a link to open the report directly along with the path information.
+The output will be shown in the Details Section of AIP Console and the "Execute" tab of CMS in the "Reports and Logs" section with a link to open the report directly along with the path information.
 
 <a name="expect"></a>
 ## What results can you expect?
 Two files will be generated :
-1. A power point document with below details :  
+1. A PowerPoint document with below details :  
     * File extensions and their file count delivered → Collected based on DMT reports
     * Technology/Framework Identified → Collected based on DMT reports
     * DB Artifacts and their count  → Consolidated based on analysis results
-    * List of System Entry Points  → Identified by product out-of-the-box using standard configuration kit
-    * List of Custom Entry points  → Identified by extension using pre-defined logics as part of extension
-    * List of System End Points    → Identified by product out-of-the-box using standard configuration kit
-    * List of Custom End points    → Identified by extension using pre-defined logics as part of extension
+    * List of System Entry Points  → Identified by the product out-of-the-box using standard configuration kit
+    * List of Custom Entry Points  → Identified by the extension using pre-defined logic as part of the extension
+    * List of System End Points    → Identified by the product out-of-the-box using standard configuration kit
+    * List of Custom End Points    → Identified by extension using pre-defined logic as part of the extension
 
 
 
 <a name="Bat"></a>
 ## How to use Bat File
 If we forgot to use the extension during analysis/snapshot time, in that situation we can use the bat tool to get the same output.
-Points to check before using bat tool.
+Points to check before using the BAT tool.
 1. Bat tool will be available in the same extension which has been downloaded from the CASTEXTEND/Extension Downloader with the name of "com.castsoftware.uc.RapidDiscoveyConfiguration".
 2. In this folder "onboarding.bat" file available. 
-3. Right click and open in notepad++.
+3. Right-click and open in notepad++.
 4. Provide the required details and then execute it.
 
 <a name="KnownIssues"></a>
