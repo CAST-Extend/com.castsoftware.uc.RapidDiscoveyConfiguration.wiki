@@ -10,7 +10,6 @@ Welcome to the com.castsoftware.uc.RapidDiscoveyConfig wiki!
 - [Supported DBMS servers](#SupportedDBMS)
 - [Configuration instructions](#Configuration)
 - [Operation instructions](#Operation)  
-   - [Analysis processing](#Analysis)
    - [Checks to be performed upon analysis](#Checks)
 - [What results can you expect?](#expect)
 - [How to execute from CLI](#Bat)
