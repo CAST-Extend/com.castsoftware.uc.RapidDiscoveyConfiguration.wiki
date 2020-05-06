@@ -21,6 +21,8 @@ Welcome to the com.castsoftware.uc.RapidDiscoveyConfig wiki!
 
 ## **Introduction**
 
+CAST AIP is a complete solution for measuring an application. It becomes very critical to ensure that the application is configured right, and the analysis results are complete. This kit is an effort to ensure that all the configurations are done right, and the analysis results are complete. This is focused on doing the maximum checks in the minimum time as it comes up as a package of results rather than individual doing the individual checks. 
+
 This extension will be useful when analyzing Java, .NET, Mainframe, or C++ applications to get a quick overview of them by
 providing two consolidated discovery reports. 
 * An **Excel document** that identifies the number of database artifacts and detect potential isolated technologies, 
@@ -153,7 +155,6 @@ None reported yet. Please report the issues to tooling team
 
 
  
-
 
 
 
