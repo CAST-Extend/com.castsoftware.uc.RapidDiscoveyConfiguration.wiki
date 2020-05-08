@@ -113,6 +113,10 @@ The excel document contains the following columns
 * **AIA Interpretations/Actions** includes some useful information about the check and recommendations on actions to follow if the check result is FAILED.
 * **Final Verdict** include the final result of the audit report based on audit results. Its value can be GO or NO GO, and it can be in Green, Amber, or Red.
 
+If the audit result is FAILED, a detailed report will be generating indicating the list of technologies that have no dependencies with others.
+
+If this the case, please check application architecture and if necessary do research to identify possible missing links, as this might impact end to end transactions. 
+
 <a name="Bat"></a>
 ## How to execute from CLI
 If the extension has been installed after the execution of analysis/snapshot, it can be executed via CLI using an included BAT tool:
