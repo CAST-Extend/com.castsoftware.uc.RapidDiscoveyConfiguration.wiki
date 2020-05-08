@@ -115,7 +115,7 @@ The excel document contains the following columns
 
 If the audit result is FAILED, a detailed report will be generating indicating the list of technologies that have no dependencies with others.
 
-If this the case, please check application architecture and if necessary do research to identify possible missing links, as this might impact end to end transactions. 
+If this is the case, please check application architecture and if necessary do research to identify possible missing links, as this might impact end to end transactions. 
 
 <a name="Bat"></a>
 ## How to execute from CLI
