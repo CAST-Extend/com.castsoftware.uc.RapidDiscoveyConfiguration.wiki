@@ -155,6 +155,8 @@ None reported yet. Please report the issues to tooling team
   - Fixed the formatting and details reports issue.
 ### Version 1.0.2
 - Modified the checks
+### Version 1.0.3
+- Fixed the Report issue which was not publishing
 
 
 
