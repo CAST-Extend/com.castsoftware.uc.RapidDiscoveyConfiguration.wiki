@@ -157,6 +157,8 @@ None reported yet. Please report the issues to tooling team
 - Modified the checks
 ### Version 1.0.3
 - Fixed the Report issue which was not publishing
+### Version 1.0.4
+- Fixed the PPT Report issue for some of the slide data was not populating.
 
 
 
